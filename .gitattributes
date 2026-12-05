@@ -1,0 +1,3 @@
+# Preserve the original line endings in the fixed-width survey files.
+ASI-data/1999-00/data/*.TXT -text
+*.pdf binary
